@@ -20,3 +20,8 @@ It show README.md in the way gitlab does.
 
 # Limitation
   * Doesn't show up in public share
+
+# Releases
+  * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
+
+
