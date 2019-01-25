@@ -23,5 +23,6 @@ It show README.md in the way gitlab does.
 
 # Releases
   * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
+  * 1.0.1 [files_readmemd.tgz](uploads/c6d7ca216f0cfd14f79acdd931c2db4e/files_readmemd.tgz)
 
 
