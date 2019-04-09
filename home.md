@@ -13,16 +13,14 @@ It show README.md in the way gitlab does.
 
   * Create a README.md file (case sensitive name) and fill it with the apropriate Markdown content.
   * You can do the same with the HEADER.md file.
-  * It's rendered using the markdown engine. Before file list for the HEADER.md, after file list for the README.md
-  
-# Requirement
-  * [MarkDown editor](https://apps.nextcloud.com/apps/files_markdown) need to be installed
+  * It's rendered using the same  markdown engine as the apps. Before file list for the HEADER.md, after file list for the README.md
+  * You can now use .README.md & .HEADER.md .It means that you can now hide those files.
+  * It render now in public shared !
 
-# Limitation
-  * Doesn't show up in public share
 
 # Releases
   * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
   * 1.0.1 [files_readmemd.tgz](uploads/c6d7ca216f0cfd14f79acdd931c2db4e/files_readmemd.tgz)
+  * 1.0.2 TO BE RELEASED
 
 
