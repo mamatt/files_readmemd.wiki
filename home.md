@@ -25,6 +25,6 @@ Now you can use template to customize the README.md/HEADER.md rendering.
 # Releases
   * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
   * 1.0.1 [files_readmemd.tgz](uploads/c6d7ca216f0cfd14f79acdd931c2db4e/files_readmemd.tgz)
-  * 1.0.2 TO BE RELEASED
+  * 1.0.2 [files_readmemd.tar.gz](uploads/727823d01a822ceb2a4540b380be837c/files_readmemd.tar.gz)
 
 
