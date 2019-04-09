@@ -17,6 +17,10 @@ It show README.md in the way gitlab does.
   * You can now use .README.md & .HEADER.md .It means that you can now hide those files.
   * It render now in public shared !
 
+Now you can use template to customize the README.md/HEADER.md rendering.
+
+  * Create your own theme and use your own content.css (see css/content.css file)
+  * Rendering is done inside a div contenair with headermd or readmemd class.
 
 # Releases
   * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
