@@ -32,6 +32,13 @@ The following markdown plugins are available, more to come, fill a issue if you 
 ](https://www.npmjs.com/package/markdown-it-task-lists)
  * Code highlight : [markdown-it-highlightjs](https://www.npmjs.com/package/markdown-it-highlightjs)
 
+# Admin section
+
+ There is a new admin section in settings letting you tweak README.md
+
+ * You have now some appearance options
+ * Multi rendering engine are available
+ * You can choose which filenames are to be used for header/footer content.
 
 # Releases
   * 1.0.0 [files_readmemd.tgz](uploads/ed4149d5f0933715f235f48e0ae9738a/files_readmemd.tgz)
