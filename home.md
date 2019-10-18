@@ -48,5 +48,6 @@ The following markdown plugins are available, more to come, fill a issue if you 
   * 1.0.4 [files_readmemd.tar.gz](uploads/9036dcae59eb21ebe19b90b41d3c8b76/files_readmemd.tar.gz)
   * 1.1.0 [files_readmemd.tar.gz](uploads/d2f0276d5f31cb0a0fd79910e2e49358/files_readmemd.tar.gz)
   * 1.1.1 [files_readmemd.tar.gz](uploads/585717c94ed588e59b255324c7f79bd8/files_readmemd.tar.gz)
+  * 1.1.2 [files_readmemd.tar.gz](uploads/3c17fcee5fe4a7a7d77ac59de6feca96/files_readmemd.tar.gz)
 
 
