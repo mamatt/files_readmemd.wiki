@@ -28,9 +28,13 @@ Now you can use template to customize the README.md/HEADER.md rendering.
 The following markdown plugins are available, more to come, fill a issue if you need more.
 
  * Image sizing :  [markdown-it-imsize](https://www.npmjs.com/package/markdown-it-imsize)
- * Task list : [markdown-it-task-lists
-](https://www.npmjs.com/package/markdown-it-task-lists)
+ * Task list : [markdown-it-task-lists](https://www.npmjs.com/package/markdown-it-task-lists)
  * Code highlight : [markdown-it-highlightjs](https://www.npmjs.com/package/markdown-it-highlightjs)
+ * Mermaid : [markdown-it-mermaid-plus](https://www.npmjs.com/package/markdown-it-mermaid-plus)
+ * Katex : [markdown-it-katex](https://www.npmjs.com/package/markdown-it-katex)
+ * image resize : [imsize](https://www.npmjs.com/package/markdown-it-imsize)
+ * Anchord : [markdown-it-anchor](https://www.npmjs.com/package/markdown-it-anchor)
+ * Table of Contents : [markdown-it-toc-done-right](https://www.npmjs.com/package/markdown-it-toc-done-right)
 
 # Admin section
 
@@ -50,5 +54,6 @@ The following markdown plugins are available, more to come, fill a issue if you 
   * 1.1.1 [files_readmemd.tar.gz](uploads/585717c94ed588e59b255324c7f79bd8/files_readmemd.tar.gz)
   * 1.1.2 [files_readmemd.tar.gz](uploads/3c17fcee5fe4a7a7d77ac59de6feca96/files_readmemd.tar.gz)
   * 1.1.3 [files_readmemd.tar.gz](uploads/a6ed5ada9417c6aba8c62bce0db02461/files_readmemd.tar.gz)
+  * 1.1.4 [files_readmemd.tar.gz](uploads/e1d280e855f37e5f0a421c757868113c/files_readmemd.tar.gz)
 
 
