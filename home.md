@@ -1,4 +1,4 @@
-Files README.md
+README.md
 ---
 
 Show README.md & HEADER.md gitlab style on your NextCloud !
@@ -55,5 +55,6 @@ The following markdown plugins are available, more to come, fill a issue if you 
   * 1.1.2 [files_readmemd.tar.gz](uploads/3c17fcee5fe4a7a7d77ac59de6feca96/files_readmemd.tar.gz)
   * 1.1.3 [files_readmemd.tar.gz](uploads/a6ed5ada9417c6aba8c62bce0db02461/files_readmemd.tar.gz)
   * 1.1.4 [files_readmemd.tar.gz](uploads/e1d280e855f37e5f0a421c757868113c/files_readmemd.tar.gz)
+  * 1.2.0 [files_readmemd.tar.gz](uploads/e772ec018ce4fb2ece1065bea27901cc/files_readmemd.tar.gz)
 
 
